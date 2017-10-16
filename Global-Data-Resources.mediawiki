@@ -1,6 +1,6 @@
 The big list of resources for exploration is available for now in the Issues.  We use this space to think about a resource's application or relationship to certain country contexts.
 
-*Under Development*
+_Under Development_
 
 
 * [[Philippines]]
